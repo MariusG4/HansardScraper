@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing and research scripts
+
+# Local results
+results.xlsx
+Hansard_Contributions.xlsx
+Hansard_Export.xlsx
+*.xlsx
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
