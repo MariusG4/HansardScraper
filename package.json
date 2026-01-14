@@ -11,6 +11,8 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@hieutran094/camoufox-js": "^0.6.4",
+    "axios": "^1.13.2",
     "date-fns": "^4.1.0",
     "exceljs": "^4.4.0",
     "playwright": "^1.57.0",
